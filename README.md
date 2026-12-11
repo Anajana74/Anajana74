@@ -120,21 +120,8 @@ Python | YOLOv5 | OpenCV | Deep Learning | CNN
 
 ---
 
-### 🌐 3. FAPSS Website
 
-**Web Development Project**
-
-A website development project demonstrating web development and frontend implementation skills.
-
-**Technologies Used:**
-
-Web Technologies
-
-🔗 [View Repository](https://github.com/Anajana74/FapssWebsite)
-
----
-
-### 🔍 4. Fake Logo Detection
+### 🔍 3. Fake Logo Detection
 
 **Python Project**
 
