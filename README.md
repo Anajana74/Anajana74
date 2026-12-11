@@ -99,29 +99,7 @@ React.js | JavaScript | ASP.NET Core 8 Web API | Entity Framework Core | MySQL
 
 ---
 
-### 🎯 2. Weapon Detection in Real-Time CCTV Using Deep Learning
-
-**Academic Project | Computer Vision**
-
-Developed a real-time weapon detection system using deep learning to monitor CCTV footage and identify potentially harmful objects.
-
-**Key Features:**
-- Real-time object detection using YOLOv5.
-- CCTV video monitoring.
-- Image preprocessing and model training.
-- Detection speed and accuracy optimization.
-- Automated alert mechanism.
-
-**Technologies Used:**
-
-Python | YOLOv5 | OpenCV | Deep Learning | CNN
-
-🔗 [View Repository](https://github.com/Anajana74/Weapon-detection)
-
----
-
-
-### 🔍 3. Fake Logo Detection
+### 🔍 2. Fake Logo Detection
 
 **Python Project**
 
